@@ -6,8 +6,159 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		71B202002F499B74008FD986 /* MakeSingleHeader.py in Resources */ = {isa = PBXBuildFile; fileRef = 71B201FB2F499B74008FD986 /* MakeSingleHeader.py */; };
+		71B202012F499B74008FD986 /* LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 71B201FD2F499B74008FD986 /* LICENSE.txt */; };
+		71B202022F499B74008FD986 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 71B201FE2F499B74008FD986 /* README.md */; };
+		71B202052F499BF9008FD986 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 71B202042F499BF9008FD986 /* Metal.framework */; };
+		71B202072F499C02008FD986 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 71B202062F499C02008FD986 /* Foundation.framework */; };
+		71B202092F499C09008FD986 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 71B202082F499C09008FD986 /* QuartzCore.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		71B2015A2F499B64008FD986 /* Metal 3D Engine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Metal 3D Engine.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		71B2016F2F499B74008FD986 /* Foundation.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Foundation.hpp; sourceTree = "<group>"; };
+		71B201702F499B74008FD986 /* NSArray.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSArray.hpp; sourceTree = "<group>"; };
+		71B201712F499B74008FD986 /* NSAutoreleasePool.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSAutoreleasePool.hpp; sourceTree = "<group>"; };
+		71B201722F499B74008FD986 /* NSBundle.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSBundle.hpp; sourceTree = "<group>"; };
+		71B201732F499B74008FD986 /* NSData.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSData.hpp; sourceTree = "<group>"; };
+		71B201742F499B74008FD986 /* NSDate.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSDate.hpp; sourceTree = "<group>"; };
+		71B201752F499B74008FD986 /* NSDefines.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSDefines.hpp; sourceTree = "<group>"; };
+		71B201762F499B74008FD986 /* NSDictionary.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSDictionary.hpp; sourceTree = "<group>"; };
+		71B201772F499B74008FD986 /* NSEnumerator.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSEnumerator.hpp; sourceTree = "<group>"; };
+		71B201782F499B74008FD986 /* NSError.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSError.hpp; sourceTree = "<group>"; };
+		71B201792F499B74008FD986 /* NSLock.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSLock.hpp; sourceTree = "<group>"; };
+		71B2017A2F499B74008FD986 /* NSNotification.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSNotification.hpp; sourceTree = "<group>"; };
+		71B2017B2F499B74008FD986 /* NSNumber.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSNumber.hpp; sourceTree = "<group>"; };
+		71B2017C2F499B74008FD986 /* NSObjCRuntime.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSObjCRuntime.hpp; sourceTree = "<group>"; };
+		71B2017D2F499B74008FD986 /* NSObject.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSObject.hpp; sourceTree = "<group>"; };
+		71B2017E2F499B74008FD986 /* NSPrivate.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSPrivate.hpp; sourceTree = "<group>"; };
+		71B2017F2F499B74008FD986 /* NSProcessInfo.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSProcessInfo.hpp; sourceTree = "<group>"; };
+		71B201802F499B74008FD986 /* NSRange.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSRange.hpp; sourceTree = "<group>"; };
+		71B201812F499B74008FD986 /* NSSet.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSSet.hpp; sourceTree = "<group>"; };
+		71B201822F499B74008FD986 /* NSSharedPtr.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSSharedPtr.hpp; sourceTree = "<group>"; };
+		71B201832F499B74008FD986 /* NSString.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSString.hpp; sourceTree = "<group>"; };
+		71B201842F499B74008FD986 /* NSTypes.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSTypes.hpp; sourceTree = "<group>"; };
+		71B201852F499B74008FD986 /* NSURL.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = NSURL.hpp; sourceTree = "<group>"; };
+		71B201872F499B74008FD986 /* Metal.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Metal.hpp; sourceTree = "<group>"; };
+		71B201882F499B74008FD986 /* MTL4AccelerationStructure.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4AccelerationStructure.hpp; sourceTree = "<group>"; };
+		71B201892F499B74008FD986 /* MTL4Archive.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4Archive.hpp; sourceTree = "<group>"; };
+		71B2018A2F499B74008FD986 /* MTL4ArgumentTable.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4ArgumentTable.hpp; sourceTree = "<group>"; };
+		71B2018B2F499B74008FD986 /* MTL4BinaryFunction.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4BinaryFunction.hpp; sourceTree = "<group>"; };
+		71B2018C2F499B74008FD986 /* MTL4BinaryFunctionDescriptor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4BinaryFunctionDescriptor.hpp; sourceTree = "<group>"; };
+		71B2018D2F499B74008FD986 /* MTL4CommandAllocator.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4CommandAllocator.hpp; sourceTree = "<group>"; };
+		71B2018E2F499B74008FD986 /* MTL4CommandBuffer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4CommandBuffer.hpp; sourceTree = "<group>"; };
+		71B2018F2F499B74008FD986 /* MTL4CommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4CommandEncoder.hpp; sourceTree = "<group>"; };
+		71B201902F499B74008FD986 /* MTL4CommandQueue.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4CommandQueue.hpp; sourceTree = "<group>"; };
+		71B201912F499B74008FD986 /* MTL4CommitFeedback.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4CommitFeedback.hpp; sourceTree = "<group>"; };
+		71B201922F499B74008FD986 /* MTL4Compiler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4Compiler.hpp; sourceTree = "<group>"; };
+		71B201932F499B74008FD986 /* MTL4CompilerTask.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4CompilerTask.hpp; sourceTree = "<group>"; };
+		71B201942F499B74008FD986 /* MTL4ComputeCommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4ComputeCommandEncoder.hpp; sourceTree = "<group>"; };
+		71B201952F499B74008FD986 /* MTL4ComputePipeline.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4ComputePipeline.hpp; sourceTree = "<group>"; };
+		71B201962F499B74008FD986 /* MTL4Counters.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4Counters.hpp; sourceTree = "<group>"; };
+		71B201972F499B74008FD986 /* MTL4FunctionDescriptor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4FunctionDescriptor.hpp; sourceTree = "<group>"; };
+		71B201982F499B74008FD986 /* MTL4LibraryDescriptor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4LibraryDescriptor.hpp; sourceTree = "<group>"; };
+		71B201992F499B74008FD986 /* MTL4LibraryFunctionDescriptor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4LibraryFunctionDescriptor.hpp; sourceTree = "<group>"; };
+		71B2019A2F499B74008FD986 /* MTL4LinkingDescriptor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4LinkingDescriptor.hpp; sourceTree = "<group>"; };
+		71B2019B2F499B74008FD986 /* MTL4MachineLearningCommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4MachineLearningCommandEncoder.hpp; sourceTree = "<group>"; };
+		71B2019C2F499B74008FD986 /* MTL4MachineLearningPipeline.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4MachineLearningPipeline.hpp; sourceTree = "<group>"; };
+		71B2019D2F499B74008FD986 /* MTL4MeshRenderPipeline.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4MeshRenderPipeline.hpp; sourceTree = "<group>"; };
+		71B2019E2F499B74008FD986 /* MTL4PipelineDataSetSerializer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4PipelineDataSetSerializer.hpp; sourceTree = "<group>"; };
+		71B2019F2F499B74008FD986 /* MTL4PipelineState.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4PipelineState.hpp; sourceTree = "<group>"; };
+		71B201A02F499B74008FD986 /* MTL4RenderCommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4RenderCommandEncoder.hpp; sourceTree = "<group>"; };
+		71B201A12F499B74008FD986 /* MTL4RenderPass.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4RenderPass.hpp; sourceTree = "<group>"; };
+		71B201A22F499B74008FD986 /* MTL4RenderPipeline.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4RenderPipeline.hpp; sourceTree = "<group>"; };
+		71B201A32F499B74008FD986 /* MTL4SpecializedFunctionDescriptor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4SpecializedFunctionDescriptor.hpp; sourceTree = "<group>"; };
+		71B201A42F499B74008FD986 /* MTL4StitchedFunctionDescriptor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4StitchedFunctionDescriptor.hpp; sourceTree = "<group>"; };
+		71B201A52F499B74008FD986 /* MTL4TileRenderPipeline.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4TileRenderPipeline.hpp; sourceTree = "<group>"; };
+		71B201A62F499B74008FD986 /* MTLAccelerationStructure.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLAccelerationStructure.hpp; sourceTree = "<group>"; };
+		71B201A72F499B74008FD986 /* MTLAccelerationStructureCommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLAccelerationStructureCommandEncoder.hpp; sourceTree = "<group>"; };
+		71B201A82F499B74008FD986 /* MTLAccelerationStructureTypes.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLAccelerationStructureTypes.hpp; sourceTree = "<group>"; };
+		71B201A92F499B74008FD986 /* MTLAllocation.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLAllocation.hpp; sourceTree = "<group>"; };
+		71B201AA2F499B74008FD986 /* MTLArgument.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLArgument.hpp; sourceTree = "<group>"; };
+		71B201AB2F499B74008FD986 /* MTLArgumentEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLArgumentEncoder.hpp; sourceTree = "<group>"; };
+		71B201AC2F499B74008FD986 /* MTLBinaryArchive.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLBinaryArchive.hpp; sourceTree = "<group>"; };
+		71B201AD2F499B74008FD986 /* MTLBlitCommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLBlitCommandEncoder.hpp; sourceTree = "<group>"; };
+		71B201AE2F499B74008FD986 /* MTLBlitPass.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLBlitPass.hpp; sourceTree = "<group>"; };
+		71B201AF2F499B74008FD986 /* MTLBuffer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLBuffer.hpp; sourceTree = "<group>"; };
+		71B201B02F499B74008FD986 /* MTLCaptureManager.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLCaptureManager.hpp; sourceTree = "<group>"; };
+		71B201B12F499B74008FD986 /* MTLCaptureScope.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLCaptureScope.hpp; sourceTree = "<group>"; };
+		71B201B22F499B74008FD986 /* MTLCommandBuffer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLCommandBuffer.hpp; sourceTree = "<group>"; };
+		71B201B32F499B74008FD986 /* MTLCommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLCommandEncoder.hpp; sourceTree = "<group>"; };
+		71B201B42F499B74008FD986 /* MTLCommandQueue.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLCommandQueue.hpp; sourceTree = "<group>"; };
+		71B201B52F499B74008FD986 /* MTLComputeCommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLComputeCommandEncoder.hpp; sourceTree = "<group>"; };
+		71B201B62F499B74008FD986 /* MTLComputePass.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLComputePass.hpp; sourceTree = "<group>"; };
+		71B201B72F499B74008FD986 /* MTLComputePipeline.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLComputePipeline.hpp; sourceTree = "<group>"; };
+		71B201B82F499B74008FD986 /* MTLCounters.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLCounters.hpp; sourceTree = "<group>"; };
+		71B201B92F499B74008FD986 /* MTLDataType.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLDataType.hpp; sourceTree = "<group>"; };
+		71B201BA2F499B74008FD986 /* MTLDefines.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLDefines.hpp; sourceTree = "<group>"; };
+		71B201BB2F499B74008FD986 /* MTLDepthStencil.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLDepthStencil.hpp; sourceTree = "<group>"; };
+		71B201BC2F499B74008FD986 /* MTLDevice.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLDevice.hpp; sourceTree = "<group>"; };
+		71B201BD2F499B74008FD986 /* MTLDrawable.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLDrawable.hpp; sourceTree = "<group>"; };
+		71B201BE2F499B74008FD986 /* MTLDynamicLibrary.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLDynamicLibrary.hpp; sourceTree = "<group>"; };
+		71B201BF2F499B74008FD986 /* MTLEvent.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLEvent.hpp; sourceTree = "<group>"; };
+		71B201C02F499B74008FD986 /* MTLFence.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFence.hpp; sourceTree = "<group>"; };
+		71B201C12F499B74008FD986 /* MTLFunctionConstantValues.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFunctionConstantValues.hpp; sourceTree = "<group>"; };
+		71B201C22F499B74008FD986 /* MTLFunctionDescriptor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFunctionDescriptor.hpp; sourceTree = "<group>"; };
+		71B201C32F499B74008FD986 /* MTLFunctionHandle.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFunctionHandle.hpp; sourceTree = "<group>"; };
+		71B201C42F499B74008FD986 /* MTLFunctionLog.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFunctionLog.hpp; sourceTree = "<group>"; };
+		71B201C52F499B74008FD986 /* MTLFunctionStitching.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFunctionStitching.hpp; sourceTree = "<group>"; };
+		71B201C62F499B74008FD986 /* MTLGPUAddress.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLGPUAddress.hpp; sourceTree = "<group>"; };
+		71B201C72F499B74008FD986 /* MTLHeaderBridge.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLHeaderBridge.hpp; sourceTree = "<group>"; };
+		71B201C82F499B74008FD986 /* MTLHeap.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLHeap.hpp; sourceTree = "<group>"; };
+		71B201C92F499B74008FD986 /* MTLIndirectCommandBuffer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLIndirectCommandBuffer.hpp; sourceTree = "<group>"; };
+		71B201CA2F499B74008FD986 /* MTLIndirectCommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLIndirectCommandEncoder.hpp; sourceTree = "<group>"; };
+		71B201CB2F499B74008FD986 /* MTLIntersectionFunctionTable.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLIntersectionFunctionTable.hpp; sourceTree = "<group>"; };
+		71B201CC2F499B74008FD986 /* MTLIOCommandBuffer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLIOCommandBuffer.hpp; sourceTree = "<group>"; };
+		71B201CD2F499B74008FD986 /* MTLIOCommandQueue.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLIOCommandQueue.hpp; sourceTree = "<group>"; };
+		71B201CE2F499B74008FD986 /* MTLIOCompressor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLIOCompressor.hpp; sourceTree = "<group>"; };
+		71B201CF2F499B74008FD986 /* MTLLibrary.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLLibrary.hpp; sourceTree = "<group>"; };
+		71B201D02F499B74008FD986 /* MTLLinkedFunctions.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLLinkedFunctions.hpp; sourceTree = "<group>"; };
+		71B201D12F499B74008FD986 /* MTLLogState.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLLogState.hpp; sourceTree = "<group>"; };
+		71B201D22F499B74008FD986 /* MTLParallelRenderCommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLParallelRenderCommandEncoder.hpp; sourceTree = "<group>"; };
+		71B201D32F499B74008FD986 /* MTLPipeline.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLPipeline.hpp; sourceTree = "<group>"; };
+		71B201D42F499B74008FD986 /* MTLPixelFormat.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLPixelFormat.hpp; sourceTree = "<group>"; };
+		71B201D52F499B74008FD986 /* MTLPrivate.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLPrivate.hpp; sourceTree = "<group>"; };
+		71B201D62F499B74008FD986 /* MTLRasterizationRate.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLRasterizationRate.hpp; sourceTree = "<group>"; };
+		71B201D72F499B74008FD986 /* MTLRenderCommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLRenderCommandEncoder.hpp; sourceTree = "<group>"; };
+		71B201D82F499B74008FD986 /* MTLRenderPass.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLRenderPass.hpp; sourceTree = "<group>"; };
+		71B201D92F499B74008FD986 /* MTLRenderPipeline.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLRenderPipeline.hpp; sourceTree = "<group>"; };
+		71B201DA2F499B74008FD986 /* MTLResidencySet.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLResidencySet.hpp; sourceTree = "<group>"; };
+		71B201DB2F499B74008FD986 /* MTLResource.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLResource.hpp; sourceTree = "<group>"; };
+		71B201DC2F499B74008FD986 /* MTLResourceStateCommandEncoder.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLResourceStateCommandEncoder.hpp; sourceTree = "<group>"; };
+		71B201DD2F499B74008FD986 /* MTLResourceStatePass.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLResourceStatePass.hpp; sourceTree = "<group>"; };
+		71B201DE2F499B74008FD986 /* MTLResourceViewPool.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLResourceViewPool.hpp; sourceTree = "<group>"; };
+		71B201DF2F499B74008FD986 /* MTLSampler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLSampler.hpp; sourceTree = "<group>"; };
+		71B201E02F499B74008FD986 /* MTLStageInputOutputDescriptor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLStageInputOutputDescriptor.hpp; sourceTree = "<group>"; };
+		71B201E12F499B74008FD986 /* MTLTensor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLTensor.hpp; sourceTree = "<group>"; };
+		71B201E22F499B74008FD986 /* MTLTexture.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLTexture.hpp; sourceTree = "<group>"; };
+		71B201E32F499B74008FD986 /* MTLTextureViewPool.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLTextureViewPool.hpp; sourceTree = "<group>"; };
+		71B201E42F499B74008FD986 /* MTLTypes.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLTypes.hpp; sourceTree = "<group>"; };
+		71B201E52F499B74008FD986 /* MTLVersion.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLVersion.hpp; sourceTree = "<group>"; };
+		71B201E62F499B74008FD986 /* MTLVertexDescriptor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLVertexDescriptor.hpp; sourceTree = "<group>"; };
+		71B201E72F499B74008FD986 /* MTLVisibleFunctionTable.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLVisibleFunctionTable.hpp; sourceTree = "<group>"; };
+		71B201E92F499B74008FD986 /* MetalFX.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MetalFX.hpp; sourceTree = "<group>"; };
+		71B201EA2F499B74008FD986 /* MTL4FXFrameInterpolator.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4FXFrameInterpolator.hpp; sourceTree = "<group>"; };
+		71B201EB2F499B74008FD986 /* MTL4FXSpatialScaler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4FXSpatialScaler.hpp; sourceTree = "<group>"; };
+		71B201EC2F499B74008FD986 /* MTL4FXTemporalDenoisedScaler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4FXTemporalDenoisedScaler.hpp; sourceTree = "<group>"; };
+		71B201ED2F499B74008FD986 /* MTL4FXTemporalScaler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTL4FXTemporalScaler.hpp; sourceTree = "<group>"; };
+		71B201EE2F499B74008FD986 /* MTLFXDefines.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFXDefines.hpp; sourceTree = "<group>"; };
+		71B201EF2F499B74008FD986 /* MTLFXFrameInterpolator.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFXFrameInterpolator.hpp; sourceTree = "<group>"; };
+		71B201F02F499B74008FD986 /* MTLFXPrivate.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFXPrivate.hpp; sourceTree = "<group>"; };
+		71B201F12F499B74008FD986 /* MTLFXSpatialScaler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFXSpatialScaler.hpp; sourceTree = "<group>"; };
+		71B201F22F499B74008FD986 /* MTLFXTemporalDenoisedScaler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFXTemporalDenoisedScaler.hpp; sourceTree = "<group>"; };
+		71B201F32F499B74008FD986 /* MTLFXTemporalScaler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = MTLFXTemporalScaler.hpp; sourceTree = "<group>"; };
+		71B201F52F499B74008FD986 /* CADefines.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = CADefines.hpp; sourceTree = "<group>"; };
+		71B201F62F499B74008FD986 /* CAMetalDrawable.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = CAMetalDrawable.hpp; sourceTree = "<group>"; };
+		71B201F72F499B74008FD986 /* CAMetalLayer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = CAMetalLayer.hpp; sourceTree = "<group>"; };
+		71B201F82F499B74008FD986 /* CAPrivate.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = CAPrivate.hpp; sourceTree = "<group>"; };
+		71B201F92F499B74008FD986 /* QuartzCore.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = QuartzCore.hpp; sourceTree = "<group>"; };
+		71B201FB2F499B74008FD986 /* MakeSingleHeader.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = MakeSingleHeader.py; sourceTree = "<group>"; };
+		71B201FD2F499B74008FD986 /* LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE.txt; sourceTree = "<group>"; };
+		71B201FE2F499B74008FD986 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		71B202042F499BF9008FD986 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		71B202062F499C02008FD986 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		71B202082F499C09008FD986 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +174,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				71B202092F499C09008FD986 /* QuartzCore.framework in Frameworks */,
+				71B202072F499C02008FD986 /* Foundation.framework in Frameworks */,
+				71B202052F499BF9008FD986 /* Metal.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +186,9 @@
 		71B201512F499B64008FD986 = {
 			isa = PBXGroup;
 			children = (
+				71B201FF2F499B74008FD986 /* metal-cpp */,
 				71B2015C2F499B64008FD986 /* Metal 3D Engine */,
+				71B202032F499BD4008FD986 /* Frameworks */,
 				71B2015B2F499B64008FD986 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +199,202 @@
 				71B2015A2F499B64008FD986 /* Metal 3D Engine.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		71B201862F499B74008FD986 /* Foundation */ = {
+			isa = PBXGroup;
+			children = (
+				71B2016F2F499B74008FD986 /* Foundation.hpp */,
+				71B201702F499B74008FD986 /* NSArray.hpp */,
+				71B201712F499B74008FD986 /* NSAutoreleasePool.hpp */,
+				71B201722F499B74008FD986 /* NSBundle.hpp */,
+				71B201732F499B74008FD986 /* NSData.hpp */,
+				71B201742F499B74008FD986 /* NSDate.hpp */,
+				71B201752F499B74008FD986 /* NSDefines.hpp */,
+				71B201762F499B74008FD986 /* NSDictionary.hpp */,
+				71B201772F499B74008FD986 /* NSEnumerator.hpp */,
+				71B201782F499B74008FD986 /* NSError.hpp */,
+				71B201792F499B74008FD986 /* NSLock.hpp */,
+				71B2017A2F499B74008FD986 /* NSNotification.hpp */,
+				71B2017B2F499B74008FD986 /* NSNumber.hpp */,
+				71B2017C2F499B74008FD986 /* NSObjCRuntime.hpp */,
+				71B2017D2F499B74008FD986 /* NSObject.hpp */,
+				71B2017E2F499B74008FD986 /* NSPrivate.hpp */,
+				71B2017F2F499B74008FD986 /* NSProcessInfo.hpp */,
+				71B201802F499B74008FD986 /* NSRange.hpp */,
+				71B201812F499B74008FD986 /* NSSet.hpp */,
+				71B201822F499B74008FD986 /* NSSharedPtr.hpp */,
+				71B201832F499B74008FD986 /* NSString.hpp */,
+				71B201842F499B74008FD986 /* NSTypes.hpp */,
+				71B201852F499B74008FD986 /* NSURL.hpp */,
+			);
+			path = Foundation;
+			sourceTree = "<group>";
+		};
+		71B201E82F499B74008FD986 /* Metal */ = {
+			isa = PBXGroup;
+			children = (
+				71B201872F499B74008FD986 /* Metal.hpp */,
+				71B201882F499B74008FD986 /* MTL4AccelerationStructure.hpp */,
+				71B201892F499B74008FD986 /* MTL4Archive.hpp */,
+				71B2018A2F499B74008FD986 /* MTL4ArgumentTable.hpp */,
+				71B2018B2F499B74008FD986 /* MTL4BinaryFunction.hpp */,
+				71B2018C2F499B74008FD986 /* MTL4BinaryFunctionDescriptor.hpp */,
+				71B2018D2F499B74008FD986 /* MTL4CommandAllocator.hpp */,
+				71B2018E2F499B74008FD986 /* MTL4CommandBuffer.hpp */,
+				71B2018F2F499B74008FD986 /* MTL4CommandEncoder.hpp */,
+				71B201902F499B74008FD986 /* MTL4CommandQueue.hpp */,
+				71B201912F499B74008FD986 /* MTL4CommitFeedback.hpp */,
+				71B201922F499B74008FD986 /* MTL4Compiler.hpp */,
+				71B201932F499B74008FD986 /* MTL4CompilerTask.hpp */,
+				71B201942F499B74008FD986 /* MTL4ComputeCommandEncoder.hpp */,
+				71B201952F499B74008FD986 /* MTL4ComputePipeline.hpp */,
+				71B201962F499B74008FD986 /* MTL4Counters.hpp */,
+				71B201972F499B74008FD986 /* MTL4FunctionDescriptor.hpp */,
+				71B201982F499B74008FD986 /* MTL4LibraryDescriptor.hpp */,
+				71B201992F499B74008FD986 /* MTL4LibraryFunctionDescriptor.hpp */,
+				71B2019A2F499B74008FD986 /* MTL4LinkingDescriptor.hpp */,
+				71B2019B2F499B74008FD986 /* MTL4MachineLearningCommandEncoder.hpp */,
+				71B2019C2F499B74008FD986 /* MTL4MachineLearningPipeline.hpp */,
+				71B2019D2F499B74008FD986 /* MTL4MeshRenderPipeline.hpp */,
+				71B2019E2F499B74008FD986 /* MTL4PipelineDataSetSerializer.hpp */,
+				71B2019F2F499B74008FD986 /* MTL4PipelineState.hpp */,
+				71B201A02F499B74008FD986 /* MTL4RenderCommandEncoder.hpp */,
+				71B201A12F499B74008FD986 /* MTL4RenderPass.hpp */,
+				71B201A22F499B74008FD986 /* MTL4RenderPipeline.hpp */,
+				71B201A32F499B74008FD986 /* MTL4SpecializedFunctionDescriptor.hpp */,
+				71B201A42F499B74008FD986 /* MTL4StitchedFunctionDescriptor.hpp */,
+				71B201A52F499B74008FD986 /* MTL4TileRenderPipeline.hpp */,
+				71B201A62F499B74008FD986 /* MTLAccelerationStructure.hpp */,
+				71B201A72F499B74008FD986 /* MTLAccelerationStructureCommandEncoder.hpp */,
+				71B201A82F499B74008FD986 /* MTLAccelerationStructureTypes.hpp */,
+				71B201A92F499B74008FD986 /* MTLAllocation.hpp */,
+				71B201AA2F499B74008FD986 /* MTLArgument.hpp */,
+				71B201AB2F499B74008FD986 /* MTLArgumentEncoder.hpp */,
+				71B201AC2F499B74008FD986 /* MTLBinaryArchive.hpp */,
+				71B201AD2F499B74008FD986 /* MTLBlitCommandEncoder.hpp */,
+				71B201AE2F499B74008FD986 /* MTLBlitPass.hpp */,
+				71B201AF2F499B74008FD986 /* MTLBuffer.hpp */,
+				71B201B02F499B74008FD986 /* MTLCaptureManager.hpp */,
+				71B201B12F499B74008FD986 /* MTLCaptureScope.hpp */,
+				71B201B22F499B74008FD986 /* MTLCommandBuffer.hpp */,
+				71B201B32F499B74008FD986 /* MTLCommandEncoder.hpp */,
+				71B201B42F499B74008FD986 /* MTLCommandQueue.hpp */,
+				71B201B52F499B74008FD986 /* MTLComputeCommandEncoder.hpp */,
+				71B201B62F499B74008FD986 /* MTLComputePass.hpp */,
+				71B201B72F499B74008FD986 /* MTLComputePipeline.hpp */,
+				71B201B82F499B74008FD986 /* MTLCounters.hpp */,
+				71B201B92F499B74008FD986 /* MTLDataType.hpp */,
+				71B201BA2F499B74008FD986 /* MTLDefines.hpp */,
+				71B201BB2F499B74008FD986 /* MTLDepthStencil.hpp */,
+				71B201BC2F499B74008FD986 /* MTLDevice.hpp */,
+				71B201BD2F499B74008FD986 /* MTLDrawable.hpp */,
+				71B201BE2F499B74008FD986 /* MTLDynamicLibrary.hpp */,
+				71B201BF2F499B74008FD986 /* MTLEvent.hpp */,
+				71B201C02F499B74008FD986 /* MTLFence.hpp */,
+				71B201C12F499B74008FD986 /* MTLFunctionConstantValues.hpp */,
+				71B201C22F499B74008FD986 /* MTLFunctionDescriptor.hpp */,
+				71B201C32F499B74008FD986 /* MTLFunctionHandle.hpp */,
+				71B201C42F499B74008FD986 /* MTLFunctionLog.hpp */,
+				71B201C52F499B74008FD986 /* MTLFunctionStitching.hpp */,
+				71B201C62F499B74008FD986 /* MTLGPUAddress.hpp */,
+				71B201C72F499B74008FD986 /* MTLHeaderBridge.hpp */,
+				71B201C82F499B74008FD986 /* MTLHeap.hpp */,
+				71B201C92F499B74008FD986 /* MTLIndirectCommandBuffer.hpp */,
+				71B201CA2F499B74008FD986 /* MTLIndirectCommandEncoder.hpp */,
+				71B201CB2F499B74008FD986 /* MTLIntersectionFunctionTable.hpp */,
+				71B201CC2F499B74008FD986 /* MTLIOCommandBuffer.hpp */,
+				71B201CD2F499B74008FD986 /* MTLIOCommandQueue.hpp */,
+				71B201CE2F499B74008FD986 /* MTLIOCompressor.hpp */,
+				71B201CF2F499B74008FD986 /* MTLLibrary.hpp */,
+				71B201D02F499B74008FD986 /* MTLLinkedFunctions.hpp */,
+				71B201D12F499B74008FD986 /* MTLLogState.hpp */,
+				71B201D22F499B74008FD986 /* MTLParallelRenderCommandEncoder.hpp */,
+				71B201D32F499B74008FD986 /* MTLPipeline.hpp */,
+				71B201D42F499B74008FD986 /* MTLPixelFormat.hpp */,
+				71B201D52F499B74008FD986 /* MTLPrivate.hpp */,
+				71B201D62F499B74008FD986 /* MTLRasterizationRate.hpp */,
+				71B201D72F499B74008FD986 /* MTLRenderCommandEncoder.hpp */,
+				71B201D82F499B74008FD986 /* MTLRenderPass.hpp */,
+				71B201D92F499B74008FD986 /* MTLRenderPipeline.hpp */,
+				71B201DA2F499B74008FD986 /* MTLResidencySet.hpp */,
+				71B201DB2F499B74008FD986 /* MTLResource.hpp */,
+				71B201DC2F499B74008FD986 /* MTLResourceStateCommandEncoder.hpp */,
+				71B201DD2F499B74008FD986 /* MTLResourceStatePass.hpp */,
+				71B201DE2F499B74008FD986 /* MTLResourceViewPool.hpp */,
+				71B201DF2F499B74008FD986 /* MTLSampler.hpp */,
+				71B201E02F499B74008FD986 /* MTLStageInputOutputDescriptor.hpp */,
+				71B201E12F499B74008FD986 /* MTLTensor.hpp */,
+				71B201E22F499B74008FD986 /* MTLTexture.hpp */,
+				71B201E32F499B74008FD986 /* MTLTextureViewPool.hpp */,
+				71B201E42F499B74008FD986 /* MTLTypes.hpp */,
+				71B201E52F499B74008FD986 /* MTLVersion.hpp */,
+				71B201E62F499B74008FD986 /* MTLVertexDescriptor.hpp */,
+				71B201E72F499B74008FD986 /* MTLVisibleFunctionTable.hpp */,
+			);
+			path = Metal;
+			sourceTree = "<group>";
+		};
+		71B201F42F499B74008FD986 /* MetalFX */ = {
+			isa = PBXGroup;
+			children = (
+				71B201E92F499B74008FD986 /* MetalFX.hpp */,
+				71B201EA2F499B74008FD986 /* MTL4FXFrameInterpolator.hpp */,
+				71B201EB2F499B74008FD986 /* MTL4FXSpatialScaler.hpp */,
+				71B201EC2F499B74008FD986 /* MTL4FXTemporalDenoisedScaler.hpp */,
+				71B201ED2F499B74008FD986 /* MTL4FXTemporalScaler.hpp */,
+				71B201EE2F499B74008FD986 /* MTLFXDefines.hpp */,
+				71B201EF2F499B74008FD986 /* MTLFXFrameInterpolator.hpp */,
+				71B201F02F499B74008FD986 /* MTLFXPrivate.hpp */,
+				71B201F12F499B74008FD986 /* MTLFXSpatialScaler.hpp */,
+				71B201F22F499B74008FD986 /* MTLFXTemporalDenoisedScaler.hpp */,
+				71B201F32F499B74008FD986 /* MTLFXTemporalScaler.hpp */,
+			);
+			path = MetalFX;
+			sourceTree = "<group>";
+		};
+		71B201FA2F499B74008FD986 /* QuartzCore */ = {
+			isa = PBXGroup;
+			children = (
+				71B201F52F499B74008FD986 /* CADefines.hpp */,
+				71B201F62F499B74008FD986 /* CAMetalDrawable.hpp */,
+				71B201F72F499B74008FD986 /* CAMetalLayer.hpp */,
+				71B201F82F499B74008FD986 /* CAPrivate.hpp */,
+				71B201F92F499B74008FD986 /* QuartzCore.hpp */,
+			);
+			path = QuartzCore;
+			sourceTree = "<group>";
+		};
+		71B201FC2F499B74008FD986 /* SingleHeader */ = {
+			isa = PBXGroup;
+			children = (
+				71B201FB2F499B74008FD986 /* MakeSingleHeader.py */,
+			);
+			path = SingleHeader;
+			sourceTree = "<group>";
+		};
+		71B201FF2F499B74008FD986 /* metal-cpp */ = {
+			isa = PBXGroup;
+			children = (
+				71B201862F499B74008FD986 /* Foundation */,
+				71B201E82F499B74008FD986 /* Metal */,
+				71B201F42F499B74008FD986 /* MetalFX */,
+				71B201FA2F499B74008FD986 /* QuartzCore */,
+				71B201FC2F499B74008FD986 /* SingleHeader */,
+				71B201FD2F499B74008FD986 /* LICENSE.txt */,
+				71B201FE2F499B74008FD986 /* README.md */,
+			);
+			path = "metal-cpp";
+			sourceTree = "<group>";
+		};
+		71B202032F499BD4008FD986 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				71B202082F499C09008FD986 /* QuartzCore.framework */,
+				71B202062F499C02008FD986 /* Foundation.framework */,
+				71B202042F499BF9008FD986 /* Metal.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -108,6 +460,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				71B202002F499B74008FD986 /* MakeSingleHeader.py in Resources */,
+				71B202012F499B74008FD986 /* LICENSE.txt in Resources */,
+				71B202022F499B74008FD986 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -250,6 +605,7 @@
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "${PROJECT_DIR}/metal-cpp";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -277,6 +633,7 @@
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "${PROJECT_DIR}/metal-cpp";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;

@@ -5,8 +5,12 @@
 //  Created by Ray Hsiao Muguang on 2026/2/21.
 //
 
-#ifndef RendererAdapter_h
-#define RendererAdapter_h
+#import "QuartzCore/CAMetalLayer.h"
+#import "Metal/MTLDevice.h"
+#import "Renderer.hpp"
 
-
-#endif /* RendererAdapter_h */
+@interface RendererAdapter : NSObject {
+    Renderer* _pRenderer;
+}
+-(void)draw:(id <CAMetalDrawable>) drawable device: (id <MTLDevice>) device;
+@end
